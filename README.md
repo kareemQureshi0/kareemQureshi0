@@ -17,8 +17,12 @@ Final-year Computer Science student at International Islamic University, Islamab
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
+
 ---
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/abdul-kareem-8a5034353) 
+## Links
+[![LinkedIn]([https://shields.io](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white
+))](https://www.linkedin.com/in/abdul-kareem-8a5034353)
+
