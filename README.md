@@ -13,6 +13,7 @@ Final-year Computer Science student at International Islamic University, Islamab
 
 
 **Database**
+
 ![SQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 **Frameworks**
