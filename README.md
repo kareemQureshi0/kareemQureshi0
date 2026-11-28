@@ -5,6 +5,7 @@ Final-year Computer Science student at International Islamic University, Islamab
 ## 🛠 Tech Stack
 
 **Languages**  
+
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -15,8 +16,9 @@ Final-year Computer Science student at International Islamic University, Islamab
 ![SQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 **Frameworks**
-![FastAPI](https://shields.io)
-![LangChain](https://shields.io)
+
+![LangChain](https://img.shields.io)
+![FastAPI](https://img.shields.io)
 
 **Tools & Environment**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
