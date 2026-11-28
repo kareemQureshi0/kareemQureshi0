@@ -18,8 +18,8 @@ Final-year Computer Science student at International Islamic University, Islamab
 
 **Frameworks**
 
-![LangChain](https://shields.io)
-![FastAPI](https://shields.io)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
 **Tools & Environment**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
