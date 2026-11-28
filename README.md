@@ -19,6 +19,7 @@ Final-year Computer Science student at International Islamic University, Islamab
 
 ![SQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Chroma](https://img.shields.io/badge/Chroma-FF6F00?style=flat&logo=databricks&logoColor=white)
+![MS Access](https://img.shields.io/badge/MS_Access-A4373A?style=flat&logo=microsoftaccess&logoColor=white)
 
 **Frameworks**
 
