@@ -11,6 +11,9 @@ Final-year Computer Science student at International Islamic University, Islamab
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
+**GUI**
+
+![Java Swing](https://img.shields.io/badge/Java_Swing-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
 **Database**
 
